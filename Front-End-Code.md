@@ -1,0 +1,1 @@
+- Follows MVC Architecture
