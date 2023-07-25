@@ -1,5 +1,3 @@
-# Deployment
-
 ## AWS Setup
 - Create account with Free Tier and enable resources
 
